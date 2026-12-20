@@ -67,7 +67,6 @@
 ## Tools
 
 ### Reconnaissance - Subdomain Enumeration
-
 - [Subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration tool using dozens of APIs. ⭐13k+
 - [Amass](https://github.com/owasp-amass/amass) - In-depth attack surface mapping and asset discovery by OWASP.
 - [Assetfinder](https://github.com/tomnomnom/assetfinder) - Find domains and subdomains related to a given domain.

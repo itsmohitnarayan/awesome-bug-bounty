@@ -62,6 +62,7 @@
 - [Cobalt](https://cobalt.io) - Modern pentesting platform combining crowdsourced and in-house testing.
 - [Federacy](https://www.federacy.com) - Bug bounty platform for startups and growing companies.
 - [ProjectDiscovery Cloud Platform](https://projectdiscovery.io/platform) - Cloud-based scanning and attack surface management.
+- [Keiko Bug Bounty Self-Hosted Program](https://github.com/keiko-research/Bug-Bounty-SelfHosted-Program) - Self-hosted programs with reward tables, verified on official pages, USD only.
 
 ## Tools
 

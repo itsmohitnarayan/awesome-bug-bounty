@@ -62,10 +62,12 @@
 - [Cobalt](https://cobalt.io) - Modern pentesting platform combining crowdsourced and in-house testing.
 - [Federacy](https://www.federacy.com) - Bug bounty platform for startups and growing companies.
 - [ProjectDiscovery Cloud Platform](https://projectdiscovery.io/platform) - Cloud-based scanning and attack surface management.
+- [Keiko Bug Bounty Self-Hosted Program](https://github.com/keiko-research/Bug-Bounty-SelfHosted-Program) - Self-hosted programs with reward tables, verified on official pages, USD only.
 
 ## Tools
 
 ### Reconnaissance - Subdomain Enumeration
+
 - [Subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration tool using dozens of APIs. ⭐13k+
 - [Amass](https://github.com/owasp-amass/amass) - In-depth attack surface mapping and asset discovery by OWASP.
 - [Assetfinder](https://github.com/tomnomnom/assetfinder) - Find domains and subdomains related to a given domain.

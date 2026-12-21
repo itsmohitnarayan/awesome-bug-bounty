@@ -136,6 +136,7 @@
 - [SQLMap](https://sqlmap.org) - Automatic SQL injection and database takeover tool.
 - [Ghauri](https://github.com/r0oth3x49/ghauri) - Advanced SQL injection detection and exploitation tool.
 - [Dalfox](https://github.com/hahwul/dalfox) - Fast parameter analysis and XSS scanner.
+- [es-chromium](https://eyalsec.com/tools/es-chromium) - Free online DOM XSS scanner that shows where data from the URL, referrer or messages reaches HTML or script in a page.
 - [XSSer](https://github.com/epsylon/xsser) - Automatic framework to detect and report XSS vulnerabilities.
 - [kxss](https://github.com/Emoe/kxss) - Reflected parameter finder for XSS hunting.
 - [Airixss](https://github.com/ferreiraklet/airixss) - XSS reflection scanner for mass testing.

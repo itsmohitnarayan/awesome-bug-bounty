@@ -279,6 +279,7 @@
 - [DVWA](https://github.com/digininja/DVWA) - Damn Vulnerable Web Application for practicing attacks.
 - [XSS Game](https://xss-game.appspot.com/) - Google's XSS challenge game.
 - [Juice Shop](https://owasp.org/www-project-juice-shop/) - OWASP's most vulnerable modern web application.
+- [Ratchet Station](https://ratchetstation.dev) - Open-source vulnerable web app with a live, in-scope target; each captured OWASP Top 10 flag is patched and the next version ships harder.
 
 ## Blogs and Write-ups
 - [HackerOne Hacktivity](https://hackerone.com/hacktivity) - Publicly disclosed reports and write-ups from HackerOne.

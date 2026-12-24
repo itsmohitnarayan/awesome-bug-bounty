@@ -167,6 +167,7 @@
 - [Kiterunner](https://github.com/assetnote/kiterunner) - Contextual content discovery tool for APIs.
 - [jwt_tool](https://github.com/ticarpi/jwt_tool) - Toolkit for testing, tweaking, and cracking JSON Web Tokens.
 - [GraphQLmap](https://github.com/swisskyrepo/GraphQLmap) - Scripting engine to exploit GraphQL endpoints.
+- [api-bola-scan](https://github.com/MrVempiree/api-bola-scan) - Rust API BOLA/IDOR scanner for broken object level authorization, excessive data exposure and unbounded list checks, with read-only probes.
 
 ### Cloud Security
 - [CloudList](https://github.com/projectdiscovery/cloudlist) - Tool for listing assets from multiple cloud providers.

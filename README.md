@@ -61,6 +61,7 @@
 - [Open Bug Bounty](https://www.openbugbounty.org) - Non-profit, open bug bounty platform.
 - [Cobalt](https://cobalt.io) - Modern pentesting platform combining crowdsourced and in-house testing.
 - [Federacy](https://www.federacy.com) - Bug bounty platform for startups and growing companies.
+- [CyberJobs.cc Hourly Offensive & AI Red-Teaming](https://cyberjobs.cc/bug-bounty-hunters) - Live directory comparing hourly offensive-security, CVE reproduction, CTF, and AI red-teaming programs with pay ranges and screening formats.
 - [ProjectDiscovery Cloud Platform](https://projectdiscovery.io/platform) - Cloud-based scanning and attack surface management.
 
 ## Tools
